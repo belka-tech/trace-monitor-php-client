@@ -1,0 +1,22 @@
+{
+    "name": "belka-tech/trace-monitor-client",
+    "description": "Trace monitoring library",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.1",
+        "psr/log": "^1.1 || ^2.0 || ^3.0",
+        "psr/event-dispatcher": "^1.0",
+        "ext-sockets": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "vimeo/psalm": "^6.13",
+        "phpunit/phpunit": "^9.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "BelkaTech\\TraceMonitor\\": "src/"
+        }
+    }
+}
